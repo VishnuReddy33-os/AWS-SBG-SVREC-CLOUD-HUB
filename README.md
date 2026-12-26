@@ -5,8 +5,7 @@ fundamentals. It brings together a staged learning roadmap, a seven-day starter
 challenge, official AWS learning links, and beginner project ideas.
 
 This is a static website. It does not connect to AWS accounts or provide
-verified course completion. Student feedback is submitted directly through
-Google Forms.
+verified course completion.
 
 ## Features
 
@@ -16,8 +15,6 @@ Google Forms.
 - Searchable, filterable AWS resource catalogue with alphabetical sorting and
   card/list views.
 - Twelve independently expandable answers to common student questions.
-- Embedded Google Forms student feedback; responses are handled by Google Forms
-  and are not stored by the learning hub.
 - Three beginner project ideas with expandable detail, explored-state tracking,
   and filters.
 - Five after-workshop learning steps with links back to the roadmap and
@@ -27,8 +24,7 @@ Google Forms.
 - No framework, package manager, backend, or build step.
 
 Learning progress is stored in this browser's `localStorage` and is not synced
-between browsers or sent to the site owner. Feedback is submitted through
-Google Forms and is subject to Google's own handling and privacy policies.
+between browsers or sent to the site owner.
 
 ## Technologies
 
