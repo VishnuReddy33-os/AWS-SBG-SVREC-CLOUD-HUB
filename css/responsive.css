@@ -1,0 +1,192 @@
+@media (min-width: 1500px) {
+  .hero-inner,.content-shell,.footer-inner { width: min(100% - 96px, 1330px); }
+}
+@media (max-width: 1180px) {
+  .header-inner { width: calc(100% - 32px); gap: 13px; }
+  .hub-name { min-width: 192px; font-size: 11px; }
+  .hub-name>span { font-size: 12px; }
+  .nav-link { gap: 4px; padding: 0 7px; font-size: 10px; }
+  .hero-inner,.content-shell,.footer-inner { width: calc(100% - 48px); }
+  .cloud-scene { right: -30px; transform: scale(.88); transform-origin: center right; }
+  .hero-showcase { left: 53%; transform: scale(.9); transform-origin: top left; }
+  .resource-grid { gap: 12px; }
+  .challenge-days-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+}
+@media (max-width: 930px) {
+  .site-header { height: 66px; }
+  .header-inner { gap: 12px; }
+  .brand-divider-group { display: none; }
+  .hub-name { min-width: 0; }
+  .menu-toggle { display: flex; width: 44px; height: 44px; flex: 0 0 44px; flex-direction: column; align-items: center; justify-content: center; gap: 5px; margin-left: auto; background: transparent; border: 1px solid rgba(255,255,255,.24); border-radius: 8px; cursor: pointer; }
+  .menu-toggle span { width: 17px; height: 2px; background: #f4f4fa; border-radius: 2px; }
+  .primary-nav { position: absolute; top: calc(100% - 1px); right: 16px; left: auto; display: flex; width: min(320px,calc(100vw - 32px)); height: auto; flex-direction: column; align-items: stretch; gap: 4px; padding: 9px 10px 12px; visibility: hidden; background: #101a31; border: 1px solid rgba(255,255,255,.12); border-radius: 0 0 10px 10px; box-shadow: 0 8px 12px rgba(0,0,0,.18); opacity: 0; pointer-events: none; transform: translateY(-5px); transition: opacity .16s ease,transform .16s ease,visibility 0s linear .16s; }
+  .primary-nav.is-open { visibility: visible; opacity: 1; pointer-events: auto; transform: translateY(0); transition-delay: 0s; }
+  .nav-link { width: 100%; min-height: 44px; justify-content: flex-start; gap: 11px; padding: 0 12px; font-size: 12px; }
+  .nav-icon { width: 19px; text-align: center; }
+  .nav-link.is-active::after { top: 8px; right: auto; bottom: 8px; left: 2px; width: 2px; height: auto; }
+  .hero-copy { width: 69%; }
+  .hero-showcase { display: none; }
+  .cloud-scene { right: -35px; opacity: .8; transform: scale(.75); }
+  .resource-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .challenge-days-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .project-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .footer-inner { padding: 24px 0 13px; }
+  .footer-columns { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 25px; }
+  .footer-info { grid-column: 1 / -1; }
+}
+@media (max-width: 640px) {
+  html { scroll-padding-top: 70px; }
+  .site-header { height: 64px; }
+  .header-inner { width: calc(100% - 28px); gap: 10px; }
+  .college-name { font-size: 10px; }
+  .brand { gap: 8px; }
+  .header-inner>.brand-divider,.header-inner>.aws-label { display: none; }
+  .hub-name { max-width: 180px; overflow: visible; font-size: 10px; line-height: 1.15; white-space: normal; }
+  .hub-name strong { font-size: 10px; }
+  .hub-name>span { font-size: 10px; }
+  .menu-toggle { width: 44px; height: 44px; flex-basis: 44px; }
+  .primary-nav { top: 63px; right: 14px; left: 14px; width: auto; padding: 9px 10px 12px; }
+  .hero { min-height: 350px; }
+  .hero-inner { width: calc(100% - 36px); min-height: 350px; align-items: flex-start; }
+  .hero-copy { width: 100%; padding: 25px 0 30px; }
+  .eyebrow { min-height: 25px; font-size: 10px; }
+  .hero h1 { margin-top: 11px; font-size: clamp(36px,10vw,50px); letter-spacing: -2px; white-space: normal; }
+  .hero-subtitle { max-width: 330px; font-size: 15px; line-height: 1.4; }
+  .hero-description { max-width: 390px; margin-top: 8px; font-size: 12px; line-height: 1.5; }
+  .hero-actions { gap: 9px; margin-top: 14px; }
+  .button { min-height: 44px; gap: 7px; padding: 0 12px; font-size: 10px; }
+  .cloud-scene { top: 104px; right: -111px; opacity: .2; transform: scale(.77); }
+  .hero-scroll { display: none; }
+  .content-shell,.footer-inner { width: calc(100% - 32px); }
+  .resource-section { padding-top: 13px; }
+  .resource-tools { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+  .filter-wrap { grid-column: 1; grid-row: 2; }
+  .search-control { grid-column: 1 / -1; grid-row: 1; }
+  .sort-control { grid-column: 2; grid-row: 2; }
+  .view-toggle { width: 160px; grid-column: 1 / -1; grid-row: 3; justify-self: end; }
+  .section-heading { align-items: flex-start; margin: 17px 0 12px; }
+  .section-heading h2 { font-size: 18px; }
+  .section-heading p { max-width: 390px; font-size: 11px; line-height: 1.45; }
+  .result-count { margin-top: 2px; padding: 5px 7px; font-size: 9px; }
+  .resource-grid { grid-template-columns: 1fr; gap: 10px; }
+  .card-art { height: 55px; }
+  .resource-grid.is-list { grid-template-columns: 1fr; }
+  .resource-grid.is-list .resource-card { grid-template-columns: 102px 1fr; min-height: 95px; }
+  .resource-grid.is-list .card-art { min-height: 95px; }
+  .resource-grid.is-list .card-symbol { font-size: 26px; }
+  .official-note { line-height: 1.5; }
+  .learning-path-section { padding: 39px 0 43px; }
+  .learning-path-heading { margin-bottom: 18px; }
+  .learning-path-heading h2 { font-size: 25px; }
+  .roadmap-progress { margin-bottom: 19px; padding: 14px 13px 11px; }
+  .roadmap-progress-heading { align-items: flex-start; }
+  .roadmap-progress-heading>div { flex-direction: column; gap: 3px; }
+  .roadmap-reset { padding: 6px 8px; }
+  .roadmap-list { padding-left: 46px; }
+  .roadmap-list::before,.roadmap-list::after { left: 17px; }
+  .roadmap-stage { margin-bottom: 11px; }
+  .roadmap-stage-marker { top: 13px; left: -44px; width: 36px; height: 36px; font-size: 10px; }
+  .roadmap-stage-header { align-items: stretch; flex-direction: column; gap: 0; padding: 0 12px 10px 0; }
+  .roadmap-stage-toggle { min-height: 67px; padding: 12px 12px 9px 14px; }
+  .roadmap-stage-title { font-size: 15px; }
+  .roadmap-stage-badges { gap: 8px; }
+  .roadmap-complete { min-height: 44px; align-self: flex-start; margin-left: 14px; }
+  .roadmap-detail-content { padding: 0 13px 15px; }
+  .roadmap-tags { gap: 6px; }
+  .roadmap-tags li { padding: 6px 8px; font-size: 10px; }
+  .challenge-section { padding: 36px 0 39px; }
+  .challenge-intro { margin-bottom: 16px; }
+  .challenge-intro h2 { font-size: 21px; line-height: 1.3; }
+  .challenge-intro p { font-size: 11px; line-height: 1.5; }
+  .challenge-progress-panel { grid-template-columns: minmax(0,1fr) 63px; gap: 8px 10px; margin-bottom: 14px; padding: 13px 12px 11px; }
+  .challenge-progress-ring { width: 63px; height: 63px; }
+  .challenge-progress-ring::before { inset: 5px; }
+  .challenge-progress-ring>span { font-size: 12px; }
+  .challenge-progress-copy strong { font-size: 13px; }
+  .challenge-progress-actions { align-items: flex-start; flex-direction: column; gap: 7px; }
+  .challenge-storage-note { font-size: 9px; line-height: 1.4; }
+  .challenge-days-grid { grid-template-columns: 1fr; gap: 10px; }
+  .challenge-day-card { min-height: 0; padding: 13px; }
+  .challenge-day-heading { margin-bottom: 10px; }
+  .challenge-day-task p { font-size: 12px; }
+  .challenge-day-outcome { margin-top: 0; }
+  .challenge-day-button { margin-top: 10px; }
+  .challenge-success { align-items: flex-start; gap: 10px; padding: 13px; }
+  .challenge-success p { font-size: 11px; }
+  .projects-section { padding: 37px 0 42px; }
+  .projects-heading { margin-bottom: 15px; }
+  .projects-heading h2 { font-size: 23px; line-height: 1.3; }
+  .projects-heading p { font-size: 11px; }
+  .projects-toolbar { align-items: flex-start; flex-direction: column; gap: 7px; }
+  .project-progress-note { line-height: 1.4; }
+  .project-grid { grid-template-columns: 1fr; gap: 11px; }
+  .project-card { min-height: 0; }
+  .project-illustration { height: 118px; flex-basis: 118px; }
+  .project-card-body { padding: 15px; }
+  .project-description { min-height: 0; }
+  .project-card-actions { align-items: stretch; flex-direction: column; }
+  .footer-inner { padding: 19px 0 13px; }
+  .footer-columns { grid-template-columns: 1fr; gap: 21px; padding-bottom: 18px; }
+  .footer-brand strong { font-size: 13px; }
+  .footer-motto { font-size: 9px; }
+  .footer-info { grid-column: auto; }
+  .footer-bottom { flex-direction: column; gap: 5px; }
+}
+@media (max-width: 380px) {
+  .header-inner { gap: 8px; }
+  .brand { gap: 0; }
+  .brand-placeholder,.header-inner>.brand-divider,.header-inner>.aws-label { display: none; }
+  .college-name { max-width: 85px; font-size: 8px; white-space: normal; }
+  .hub-name { max-width: 100px; white-space: normal; }
+  .hub-name strong { font-size: 0; }
+  .hub-name strong::after { display: block; content: "AWS SBG - SVREC"; font-size: 9px; white-space: normal; }
+  .hub-name>span { font-size: 9px; }
+  .menu-toggle { margin-left: auto; }
+  .eyebrow { gap: 5px; padding-right: 8px; padding-left: 8px; font-size: 9px; }
+  .hero h1 { font-size: 35px; }
+  .hero,.hero-inner { min-height: 390px; }
+  .learning-path-heading h2 { font-size: 23px; }
+  .roadmap-list { padding-left: 41px; }
+  .roadmap-list::before,.roadmap-list::after { left: 15px; }
+  .roadmap-stage-marker { left: -39px; width: 32px; height: 32px; }
+}
+@media (max-width: 760px) {
+  .after-workshop { padding: 39px 0 43px; }
+  .after-workshop-heading { margin-bottom: 21px; }
+  .after-workshop-heading h2 { font-size: 23px; }
+  .action-steps { grid-template-columns: 1fr; gap: 9px; }
+  .action-steps::before { top: 24px; right: auto; bottom: 24px; left: 25px; width: 2px; height: auto; background: linear-gradient(180deg,#ff9900,#ffb13a); transform: scaleY(1); transform-origin: top center; }
+  .action-reveal-ready .action-steps:not(.is-visible)::before { transform: scaleY(0); }
+  .action-steps.is-visible::before { transform: scaleY(1); }
+  .action-step { display: flex; min-height: 78px; align-items: center; padding: 14px 15px 14px 66px; text-align: left; }
+  .action-step-number { position: absolute; top: 50%; left: 5px; width: 42px; height: 42px; margin: 0; transform: translateY(-50%); }
+  .action-step h3 { font-size: 12px; }
+  .action-step:nth-child(n) { transition-delay: .04s; }
+  .action-finale { margin-top: 21px; }
+  .action-finale>p { font-size: 17px; line-height: 1.4; }
+  .action-buttons { gap: 8px; }
+}
+@media (min-width: 931px) and (max-width: 1100px) {
+  .brand-divider-group { display: none; }
+  .hub-name { min-width: 0; }
+  .menu-toggle { display: flex; width: 44px; height: 44px; flex: 0 0 44px; flex-direction: column; align-items: center; justify-content: center; gap: 5px; margin-left: auto; background: transparent; border: 1px solid rgba(255,255,255,.24); border-radius: 8px; cursor: pointer; }
+  .menu-toggle span { width: 17px; height: 2px; background: #f4f4fa; border-radius: 2px; }
+  .primary-nav { position: absolute; top: calc(100% - 1px); right: 24px; left: auto; display: flex; width: min(320px,calc(100vw - 32px)); height: auto; flex-direction: column; align-items: stretch; gap: 4px; padding: 9px 10px 12px; visibility: hidden; background: #101a31; border: 1px solid rgba(255,255,255,.12); border-radius: 0 0 10px 10px; box-shadow: 0 8px 12px rgba(0,0,0,.18); opacity: 0; pointer-events: none; transform: translateY(-5px); transition: opacity .16s ease,transform .16s ease,visibility 0s linear .16s; }
+  .primary-nav.is-open { visibility: visible; opacity: 1; pointer-events: auto; transform: translateY(0); transition-delay: 0s; }
+  .nav-link { width: 100%; min-height: 44px; justify-content: flex-start; gap: 11px; padding: 0 12px; font-size: 12px; }
+  .nav-icon { width: 19px; text-align: center; }
+  .nav-link.is-active::after { top: 8px; right: auto; bottom: 8px; left: 2px; width: 2px; height: auto; }
+}
+@media (max-width: 640px) {
+  .faq-section { padding: 39px 0 41px; }
+  .faq-heading h2,.feedback-heading h2 { font-size: 23px; }
+  .faq-heading p,.feedback-heading p { font-size: 12px; }
+  .faq-list { gap: 8px; }
+  .faq-question { min-height: 62px; grid-template-columns: 27px minmax(0,1fr) 28px; gap: 9px; padding: 10px 11px; }
+  .faq-question-text { font-size: 12px; }
+  .faq-answer p { padding: 0 12px 14px 47px; font-size: 11px; }
+  .feedback-section { padding: 37px 0 44px; }
+  .feedback-embed-card iframe { height: 1100px; }
+  .feedback-embed-actions { display: flex; justify-content: flex-start; }
+  .feedback-open-link { max-width: 100%; }
+}
